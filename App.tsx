@@ -90,7 +90,7 @@ export default function App() {
       </View>
       <View style={s.hero}>
         <Text style={s.heroTag}>ZARAGOZA · FESTIVAL OPERATIONS</Text>
-        <Text style={[s.heroTitle,wide&&{fontSize:62}]}>THE NIGHT{ '\n' }IS YOURS.</Text>
+        <Text style={[s.heroTitle,wide&&{fontSize:62}]}>THE WORLD{ '\n' }IS YOURS.</Text>
         <Text style={s.heroSub}>Gestiona la programación del festival con datos de ejemplo en esta demo frontend.</Text>
       </View>
       {page==='dashboard' && <>
